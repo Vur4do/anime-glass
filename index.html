@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>AnimeGlass</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap&_v=20251210000717" rel="stylesheet">
+	<link rel="stylesheet" href="css/style.min.css?_v=20251210000717">
+</head>
+
+<body>
+	<div class="wrapper">
+		<header class="header lock-padding">
+	<div class="header__container container">
+		<div class="header__content">
+			<a href="#home" class="header__logo" aria-label="site logo - go to home">
+				<img src="img/logo.svg" alt="">
+			</a>
+			<div class="header__search" data-da="header-menu__body,767,last,max">
+				<label for="searchInput" class="visually-hidden">Search</label>
+				<input type="text" id="searchInput" class="header__search-input" placeholder="Search mirrors...">
+				<button id="searchBtn" type="button" class="header__search-btn" aria-label="Search">
+					<svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+						aria-hidden="true" focusable="false">
+						<path
+							d="M16.6725 16.6412L21 21M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z"
+							stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+					</svg>
+				</button>
+			</div>
+			<div class="header__menu header-menu">
+				<button type="button" class="header-menu__icon" aria-expanded="false" aria-controls="main-navigation"
+					aria-label="toggle navigation menu">
+					<span aria-hidden="true"></span>
+					<span aria-hidden="true"></span>
+					<span aria-hidden="true"></span>
+				</button>
+				<nav class="header-menu__body" id="main-navigation" aria-label="Main navigation">
+					<ul class="header-menu__list text-capitalize">
+						<li class="header-menu__item">
+							<a href="#home" class="header-menu__link">home</a>
+						</li>
+						<li class="header-menu__item">
+							<a href="#products" class="header-menu__link">Products</a>
+						</li>
+						<li class="header-menu__item">
+							<a href="#about" class="header-menu__link">About</a>
+						</li>
+					</ul>
+					<span class="header-menu__underline-decor" aria-hidden="true"></span>
+				</nav>
+			</div>
+			<button type="button" data-link="login-popup" class="header__login-btn btn btn--sm popup-link">
+				<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg"
+					xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="100px" height="100px"
+					viewBox="0 0 100 100" enable-background="new 0 0 100 100" xml:space="preserve" aria-hidden="true"
+					focusable="false">
+					<g>
+						<circle cx="50.036" cy="32.302" r="24.545" />
+						<path
+							d="M63.695,60.938h-27.39C19.017,60.938,5,74.954,5,92.243h90C95,74.954,80.983,60.938,63.695,60.938z" />
+					</g>
+				</svg>
+				<span>Login</span>
+			</button>
+		</div>
+	</div>
+</header>
+		<main>
+			<section class="hero" id="home">
+				<div class="hero__container container">
+					<div class="hero__content">
+						<div class="hero__body">
+							<h1 class="hero__title title title--big anim-item no-re-animation">
+								premium anime mirrors
+							</h1>
+							<div class="hero__text text anim-item no-re-animation">
+								Transform your space with our exclusive collection of high-quality
+								anime character mirrors. Each piece is carefully crafted with vibrant designs that bring
+								your favorite characters to life.
+							</div>
+							<dl class="hero__desrc-list anim-item no-re-animation">
+								<div class="hero__descr-item">
+									<dt class="hero__desrc-term"><span class="anim-item growing-number">500</span>+</dt>
+									<dd class="hero__desrc-details">happy customers</dd>
+								</div>
+								<div class="hero__descr-item">
+									<dt class="hero__desrc-term"><span class="anim-item growing-number">50</span>+</dt>
+									<dd class="hero__desrc-details">Anime designs</dd>
+								</div>
+								<div class="hero__descr-item">
+									<dt class="hero__desrc-term"><span class="anim-item growing-number">24</span>h</dt>
+									<dd class="hero__desrc-details">Fast shipping</dd>
+								</div>
+							</dl>
+							<div class="hero__btn-wrapper anim-item no-re-animation">
+								<a href="#products" class="hero__btn btn btn--b"
+									aria-label="Scroll to products section">
+									Explore collection
+								</a>
+							</div>
+						</div>
+						<div class="hero__image-wrapper anim-item no-re-animation">
+							<div class="hero__image">
+								<picture><source srcset="img/berserk.webp" type="image/webp"><img src="img/berserk.webp" alt="Anime mirror featuring character from Berserk"></picture>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="products" id="products">
+				<div class="products__container container">
+					<div class="products__content">
+						<h2 class="products__title title title--dec anim-item no-re-animation">
+							featured mirrors
+						</h2>
+						<ul class="products__items">
+							<li class="products__item anim-item no-re-animation">
+								<article class="product-item">
+									<div class="product-item__content">
+										<div class="product-item__image">
+											<picture><source srcset="img/naruto.webp" type="image/webp"><img src="img/naruto.jpg" alt="naruto uzumaki mirror" loading="lazy"></picture>
+										</div>
+										<div class="product-item__body">
+											<h3 class="product-item__title">
+												naruto uzumaki mirror
+											</h3>
+											<p class="product-item__price">
+												$49.99
+											</p>
+											<button type="button" class="product-item__btn btn popup-link"
+												data-link="order-popup">
+												buy now
+											</button>
+										</div>
+									</div>
+								</article>
+							</li>
+							<li class="products__item anim-item no-re-animation">
+								<article class="product-item">
+									<div class="product-item__content">
+										<div class="product-item__image">
+											<img src="img/sailor-moon.jpg" alt="sailor moon elegant mirror"
+												loading="lazy">
+										</div>
+										<div class="product-item__body">
+											<h3 class="product-item__title">
+												sailor moon elegant mirror
+											</h3>
+											<p class="product-item__price">
+												$54.99
+											</p>
+											<button type="button" class="product-item__btn btn popup-link"
+												data-link="order-popup">
+												buy now
+											</button>
+										</div>
+									</div>
+								</article>
+							</li>
+							<li class="products__item anim-item no-re-animation">
+								<article class="product-item">
+									<div class="product-item__content">
+										<div class="product-item__image">
+											<img src="img/goku-ultra-instinct.jpg" alt="goku ultra instinct mirror"
+												loading="lazy">
+										</div>
+										<div class="product-item__body">
+											<h3 class="product-item__title">
+												goku ultra instinct mirror
+											</h3>
+											<p class="product-item__price">
+												$59.99
+											</p>
+											<button type="button" class="product-item__btn btn popup-link"
+												data-link="order-popup">
+												buy now
+											</button>
+										</div>
+									</div>
+								</article>
+							</li>
+							<li class="products__item anim-item no-re-animation">
+								<article class="product-item">
+									<div class="product-item__content">
+										<div class="product-item__image">
+											<img src="img/attack-on-titan-survey-corps.jpg"
+												alt="attack on titan survey corps" loading="lazy">
+										</div>
+										<div class="product-item__body">
+											<h3 class="product-item__title">
+												attack on titan survey corps
+											</h3>
+											<p class="product-item__price">
+												$52.99
+											</p>
+											<button type="button" class="product-item__btn btn popup-link"
+												data-link="order-popup">
+												buy now
+											</button>
+										</div>
+									</div>
+								</article>
+							</li>
+							<li class="products__item anim-item no-re-animation">
+								<article class="product-item">
+									<div class="product-item__content">
+										<div class="product-item__image">
+											<img src="img/my-hero-academia-all-might.jpg"
+												alt="my hero academia all might" loading="lazy">
+										</div>
+										<div class="product-item__body">
+											<h3 class="product-item__title">
+												my hero academia all might
+											</h3>
+											<p class="product-item__price">
+												$56.99
+											</p>
+											<button type="button" class="product-item__btn btn popup-link"
+												data-link="order-popup">
+												buy now
+											</button>
+										</div>
+									</div>
+								</article>
+							</li>
+							<li class="products__item anim-item no-re-animation">
+								<article class="product-item">
+									<div class="product-item__content">
+										<div class="product-item__image">
+											<img src="img/demon-slayer-nezuko.png" alt="demon slayer nezuko"
+												loading="lazy">
+										</div>
+										<div class="product-item__body">
+											<h3 class="product-item__title">
+												demon slayer nezuko
+											</h3>
+											<p class="product-item__price">
+												$51.99
+											</p>
+											<button type="button" class="product-item__btn btn popup-link"
+												data-link="order-popup">
+												buy now
+											</button>
+										</div>
+									</div>
+								</article>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+			<section class="about" id="about">
+				<div class="about__container container">
+					<div class="about__content">
+						<h2 class="about__title title title--dec anim-item no-re-animation">
+							about AnimeGlass
+						</h2>
+						<div class="about__text text anim-item no-re-animation">
+							<p>
+								We are passionate about bringing anime art to life through premium quality mirrors. Each
+								piece is carefully designed and crafted to capture the essence of your favorite
+								characters.
+							</p>
+							<p>
+								Our mission is to help anime fans transform their spaces with unique, high-quality
+								products that celebrate the art and stories we all love.
+							</p>
+						</div>
+						<ul class="about__info-cards">
+							<li class="about__info-card about-info-card anim-item no-re-animation">
+								<div class="about-info-card__icon">
+									<img src="img/icons/palette-icon-white.svg" alt="" role="presentation">
+								</div>
+								<h3 class="about-info-card__title">
+									custom designs
+								</h3>
+								<p class="about-info-card__text">
+									Unique artwork
+								</p>
+							</li>
+							<li class="about__info-card about-info-card anim-item no-re-animation">
+								<div class="about-info-card__icon">
+									<img src="img/icons/delivery-truck-icon-white.svg" alt="" role="presentation">
+								</div>
+								<h3 class="about-info-card__title">
+									fast shipping
+								</h3>
+								<p class="about-info-card__text">
+									Delivered within 48 hours
+								</p>
+							</li>
+							<li class="about__info-card about-info-card anim-item no-re-animation">
+								<div class="about-info-card__icon">
+									<img src="img/icons/award-icon-white.svg" alt="" role="presentation">
+								</div>
+								<h3 class="about-info-card__title">
+									premium quality
+								</h3>
+								<p class="about-info-card__text">
+									Durable and vibrant prints
+								</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+		</main>
+		<footer class="footer">
+	<div class="footer__container container">
+		<div class="footer__content">
+			<div class="footer__column footer__column--info">
+				<h2 class="footer__column-title">
+					about AnimeGlass
+				</h2>
+				<div class="footer__text text">
+					<p>
+						We create premium quality mirrors featuring your favorite anime characters. Each piece is
+						crafted with attention to detail and vibrant colors that bring anime art to life.
+					</p>
+				</div>
+				<ul class="footer__socials" aria-label="social media links">
+					<li class="footer__social">
+						<a href="#" class="footer__social-link" aria-label="go to our instagram page">
+							<svg width="800px" height="800px" viewBox="0 0 24 24" fill="none"
+								xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+								<path fill-rule="evenodd" clip-rule="evenodd"
+									d="M12 18C15.3137 18 18 15.3137 18 12C18 8.68629 15.3137 6 12 6C8.68629 6 6 8.68629 6 12C6 15.3137 8.68629 18 12 18ZM12 16C14.2091 16 16 14.2091 16 12C16 9.79086 14.2091 8 12 8C9.79086 8 8 9.79086 8 12C8 14.2091 9.79086 16 12 16Z"
+									fill="#ffffff" />
+								<path
+									d="M18 5C17.4477 5 17 5.44772 17 6C17 6.55228 17.4477 7 18 7C18.5523 7 19 6.55228 19 6C19 5.44772 18.5523 5 18 5Z"
+									fill="#ffffff" />
+								<path fill-rule="evenodd" clip-rule="evenodd"
+									d="M1.65396 4.27606C1 5.55953 1 7.23969 1 10.6V13.4C1 16.7603 1 18.4405 1.65396 19.7239C2.2292 20.8529 3.14708 21.7708 4.27606 22.346C5.55953 23 7.23969 23 10.6 23H13.4C16.7603 23 18.4405 23 19.7239 22.346C20.8529 21.7708 21.7708 20.8529 22.346 19.7239C23 18.4405 23 16.7603 23 13.4V10.6C23 7.23969 23 5.55953 22.346 4.27606C21.7708 3.14708 20.8529 2.2292 19.7239 1.65396C18.4405 1 16.7603 1 13.4 1H10.6C7.23969 1 5.55953 1 4.27606 1.65396C3.14708 2.2292 2.2292 3.14708 1.65396 4.27606ZM13.4 3H10.6C8.88684 3 7.72225 3.00156 6.82208 3.0751C5.94524 3.14674 5.49684 3.27659 5.18404 3.43597C4.43139 3.81947 3.81947 4.43139 3.43597 5.18404C3.27659 5.49684 3.14674 5.94524 3.0751 6.82208C3.00156 7.72225 3 8.88684 3 10.6V13.4C3 15.1132 3.00156 16.2777 3.0751 17.1779C3.14674 18.0548 3.27659 18.5032 3.43597 18.816C3.81947 19.5686 4.43139 20.1805 5.18404 20.564C5.49684 20.7234 5.94524 20.8533 6.82208 20.9249C7.72225 20.9984 8.88684 21 10.6 21H13.4C15.1132 21 16.2777 20.9984 17.1779 20.9249C18.0548 20.8533 18.5032 20.7234 18.816 20.564C19.5686 20.1805 20.1805 19.5686 20.564 18.816C20.7234 18.5032 20.8533 18.0548 20.9249 17.1779C20.9984 16.2777 21 15.1132 21 13.4V10.6C21 8.88684 20.9984 7.72225 20.9249 6.82208C20.8533 5.94524 20.7234 5.49684 20.564 5.18404C20.1805 4.43139 19.5686 3.81947 18.816 3.43597C18.5032 3.27659 18.0548 3.14674 17.1779 3.0751C16.2777 3.00156 15.1132 3 13.4 3Z"
+									fill="#ffffff" />
+							</svg>
+						</a>
+					</li>
+					<li class="footer__social">
+						<a href="#" class="footer__social-link" aria-label="go to our tiktok channel">
+							<svg fill="#ffffff" width="800px" height="800px" viewBox="0 0 32 32" version="1.1"
+								xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+								<path
+									d="M16.656 1.029c1.637-0.025 3.262-0.012 4.886-0.025 0.054 2.031 0.878 3.859 2.189 5.213l-0.002-0.002c1.411 1.271 3.247 2.095 5.271 2.235l0.028 0.002v5.036c-1.912-0.048-3.71-0.489-5.331-1.247l0.082 0.034c-0.784-0.377-1.447-0.764-2.077-1.196l0.052 0.034c-0.012 3.649 0.012 7.298-0.025 10.934-0.103 1.853-0.719 3.543-1.707 4.954l0.020-0.031c-1.652 2.366-4.328 3.919-7.371 4.011l-0.014 0c-0.123 0.006-0.268 0.009-0.414 0.009-1.73 0-3.347-0.482-4.725-1.319l0.040 0.023c-2.508-1.509-4.238-4.091-4.558-7.094l-0.004-0.041c-0.025-0.625-0.037-1.25-0.012-1.862 0.49-4.779 4.494-8.476 9.361-8.476 0.547 0 1.083 0.047 1.604 0.136l-0.056-0.008c0.025 1.849-0.050 3.699-0.050 5.548-0.423-0.153-0.911-0.242-1.42-0.242-1.868 0-3.457 1.194-4.045 2.861l-0.009 0.030c-0.133 0.427-0.21 0.918-0.21 1.426 0 0.206 0.013 0.41 0.037 0.61l-0.002-0.024c0.332 2.046 2.086 3.59 4.201 3.59 0.061 0 0.121-0.001 0.181-0.004l-0.009 0c1.463-0.044 2.733-0.831 3.451-1.994l0.010-0.018c0.267-0.372 0.45-0.822 0.511-1.311l0.001-0.014c0.125-2.237 0.075-4.461 0.087-6.698 0.012-5.036-0.012-10.060 0.025-15.083z">
+								</path>
+							</svg>
+						</a>
+					</li>
+					<li class="footer__social">
+						<a href="#" class="footer__social-link" aria-label="go to our viber">
+							<svg width="800px" height="800px" viewBox="0 0 24 24" fill="none"
+								xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+								<path
+									d="M13 4C12.4477 4 12 4.44772 12 5C12 5.55228 12.4477 6 13 6C14.2728 6 15.2557 6.41989 15.9179 7.08211C16.5801 7.74433 17 8.72725 17 10C17 10.5523 17.4477 11 18 11C18.5523 11 19 10.5523 19 10C19 8.27275 18.4199 6.75567 17.3321 5.66789C16.2443 4.58011 14.7272 4 13 4Z"
+									fill="#ffffff" />
+								<path
+									d="M5.014 8.00613C5.12827 7.1024 6.30277 5.87414 7.23488 6.01043L7.23339 6.00894C8.01251 6.15699 8.65217 7.32965 9.07373 8.10246C9.14298 8.22942 9.20635 8.34559 9.26349 8.44465C9.55041 8.95402 9.3641 9.4701 9.09655 9.68787C9.06561 9.7128 9.03317 9.73855 8.9998 9.76504C8.64376 10.0477 8.18114 10.4149 8.28943 10.7834C8.5 11.5 11 14 12.2296 14.7107C12.6061 14.9283 12.8988 14.5057 13.1495 14.1438C13.2087 14.0583 13.2656 13.9762 13.3207 13.9067C13.5301 13.6271 14.0466 13.46 14.5548 13.736C15.3138 14.178 16.0288 14.6917 16.69 15.27C17.0202 15.546 17.0977 15.9539 16.8689 16.385C16.4659 17.1443 15.3003 18.1456 14.4542 17.9421C12.9764 17.5868 7 15.27 5.08033 8.55801C4.97981 8.26236 4.99645 8.13792 5.01088 8.02991L5.014 8.00613Z"
+									fill="#ffffff" />
+								<path
+									d="M13 7C12.4477 7 12 7.44772 12 8C12 8.55228 12.4477 9 13 9C13.1748 9 13.4332 9.09745 13.6679 9.33211C13.9025 9.56676 14 9.82523 14 10C14 10.5523 14.4477 11 15 11C15.5523 11 16 10.5523 16 10C16 9.17477 15.5975 8.43324 15.0821 7.91789C14.5668 7.40255 13.8252 7 13 7Z"
+									fill="#ffffff" />
+								<path fill-rule="evenodd" clip-rule="evenodd"
+									d="M7.51742 23.8312C7.54587 23.8469 7.57508 23.8612 7.60492 23.874C8.14762 24.1074 8.81755 23.5863 10.1574 22.5442L11.5 21.5C14.1884 21.589 16.514 21.2362 18.312 20.6071C20.3227 19.9035 21.9036 18.3226 22.6072 16.3119C23.5768 13.541 23.5768 8.45883 22.6072 5.68794C21.9036 3.67722 20.3227 2.0963 18.312 1.39271C15.1103 0.272407 8.82999 0.293306 5.68806 1.39271C3.67733 2.0963 2.09642 3.67722 1.39283 5.68794C0.423255 8.45883 0.423255 13.541 1.39283 16.3119C2.09642 18.3226 3.67733 19.9035 5.68806 20.6071C6.08252 20.7451 6.52371 20.8965 7 21C7 22.6974 7 23.5461 7.51742 23.8312ZM9 20.9107V19.7909C9 19.5557 8.836 19.3524 8.60597 19.3032C7.84407 19.1403 7.08676 18.9776 6.34862 18.7193C4.91238 18.2168 3.78316 17.0875 3.2806 15.6513C2.89871 14.5599 2.66565 12.8453 2.66565 10.9999C2.66565 9.15453 2.89871 7.43987 3.2806 6.3485C3.78316 4.91227 4.91238 3.78304 6.34862 3.28048C7.61625 2.83692 9.71713 2.56282 11.9798 2.56032C14.2422 2.55782 16.3561 2.82723 17.6514 3.28048C19.0876 3.78304 20.2169 4.91227 20.7194 6.3485C21.1013 7.43987 21.3344 9.15453 21.3344 10.9999C21.3344 12.8453 21.1013 14.5599 20.7194 15.6513C20.2169 17.0875 19.0876 18.2168 17.6514 18.7193C15.5197 19.4652 13.259 19.549 11.0239 19.4828C10.9071 19.4794 10.7926 19.5165 10.7004 19.5882L9 20.9107Z"
+									fill="#ffffff" />
+							</svg>
+						</a>
+					</li>
+				</ul>
+			</div>
+			<div class="footer__column footer__column--links">
+				<h2 class="footer__column-title">
+					quick links
+				</h2>
+				<ul class="footer__list text-capitalize">
+					<li class="footer__list-item">
+						<a href="#home" class="footer__list-link">home</a>
+					</li>
+					<li class="footer__list-item">
+						<a href="#products" class="footer__list-link">all products</a>
+					</li>
+					<li class="footer__list-item">
+						<a href="#about" class="footer__list-link">custom orders</a>
+					</li>
+					<li class="footer__list-item">
+						<a href="#about" class="footer__list-link">shipping info</a>
+					</li>
+					<li class="footer__list-item">
+						<a href="#contacts" class="footer__list-link">contact us</a>
+					</li>
+				</ul>
+			</div>
+			<div class="footer__column footer__column--contact" id="contacts">
+				<h2 class="footer__column-title">
+					contact info
+				</h2>
+				<ul class="footer__list">
+					<li class="footer__list-item">
+						<a href="https://maps.app.goo.gl/UEoT179bh93hHvsT6" target="_blank" class="footer__list-link"
+							aria-label="our physical location: Algeria, Algiers">
+							<svg xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision"
+								text-rendering="geometricPrecision" image-rendering="optimizeQuality"
+								fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 384 511.49" aria-hidden="true"
+								focusable="false">
+								<path fill="#fff"
+									d="M285.17 442.38c-23.26 25.51-50.35 48.35-80.78 66.86-3.76 2.75-8.84 3.09-13.01.42-44.94-28.6-82.7-62.95-112.39-100.3C38.06 358 12.3 301.06 3.46 246.2c-9-55.61-.58-109.13 27.1-152.65C41.48 76.38 55.4 60.7 72.41 47.19 111.43 16.1 156.03-.33 200.47.01c42.77.33 85.04 16.25 121.56 49.6 12.83 11.67 23.59 25.01 32.43 39.52 29.76 49.02 36.18 111.55 23.09 174.91-12.92 62.62-44.94 126.23-92.38 178.25v.09zm-93.2-343.5c52.77 0 95.54 42.77 95.54 95.55 0 52.77-42.77 95.54-95.54 95.54-52.78 0-95.55-42.77-95.55-95.54 0-52.78 42.77-95.55 95.55-95.55z" />
+							</svg>
+							<span>Algeria, Algiers</span>
+						</a>
+					</li>
+					<li class="footer__list-item">
+						<a href="tel:213668218841" class="footer__list-link" aria-label="our phone number +213 668 218 841">
+							<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+								version="1.1" width="256" height="256" viewBox="0 0 256 256" xml:space="preserve"
+								aria-hidden="true" focusable="false">
+								<g style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: none; fill-rule: nonzero; opacity: 1;"
+									transform="translate(1.4065934065934016 1.4065934065934016) scale(2.81 2.81)">
+									<path
+										d="M 38.789 51.211 l 10.876 10.876 c 0.974 0.974 2.471 1.194 3.684 0.543 l 13.034 -6.997 c 0.964 -0.518 2.129 -0.493 3.07 0.066 l 19.017 11.285 c 1.357 0.805 1.903 2.489 1.268 3.933 c -1.625 3.698 -4.583 10.476 -5.758 13.473 c -0.247 0.631 -0.615 1.209 -1.127 1.652 c -12.674 10.986 -37.89 -2.4 -57.191 -21.701 C 6.358 45.039 -7.028 19.823 3.958 7.149 c 0.444 -0.512 1.022 -0.88 1.652 -1.127 c 2.996 -1.175 9.775 -4.133 13.473 -5.758 c 1.444 -0.635 3.128 -0.089 3.933 1.268 l 11.285 19.017 c 0.558 0.941 0.583 2.106 0.066 3.07 L 27.37 36.651 c -0.651 1.213 -0.431 2.71 0.543 3.684 C 27.913 40.335 38.789 51.211 38.789 51.211 z"
+										style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: #ffffff; fill-rule: nonzero; opacity: 1;"
+										transform=" matrix(1 0 0 1 0 0) " stroke-linecap="round" />
+								</g>
+							</svg>
+							<span>+213668218841</span>
+						</a>
+					</li>
+					<li class="footer__list-item">
+						<a href="mailto:aniglass993@gmail.com" class="footer__list-link" aria-label="our email aniglass993@gmail.com">
+							<svg fill="#ffffff" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg"
+								xmlns:xlink="http://www.w3.org/1999/xlink" width="800px" height="800px"
+								viewBox="0 0 31.291 31.291" xml:space="preserve" aria-hidden="true" focusable="false">
+								<g>
+									<g>
+										<polygon points="30.271,5.643 1.018,5.643 15.645,19.671" />
+										<polygon points="15.645,22.539 0,7.536 0,25.648 31.291,25.648 31.291,7.536" />
+									</g>
+								</g>
+							</svg>
+							<span>aniglass993@gmail.com</span>
+						</a>
+					</li>
+				</ul>
+			</div>
+			<div class="footer__copyright text">
+				&copy; 2025 AnimeGlass. All rights reserved.
+			</div>
+		</div>
+	</div>
+</footer>
+	</div>
+	<div class="popup" id="login-popup" aria-hidden="true" role="dialog" aria-labelledby="login-title">
+		<div class="popup__body">
+			<div class="popup__content">
+				<div class="popup__content-inner">
+					<button type="button" class="popup__close close-popup" aria-label="close popup">
+						<svg fill="#ffffff" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg"
+							xmlns:xlink="http://www.w3.org/1999/xlink" width="800px" height="800px"
+							viewBox="0 0 41.756 41.756" xml:space="preserve" aria-hidden="true" focusable="false">
+							<g>
+								<path d="M27.948,20.878L40.291,8.536c1.953-1.953,1.953-5.119,0-7.071c-1.951-1.952-5.119-1.952-7.07,0L20.878,13.809L8.535,1.465
+			c-1.951-1.952-5.119-1.952-7.07,0c-1.953,1.953-1.953,5.119,0,7.071l12.342,12.342L1.465,33.22c-1.953,1.953-1.953,5.119,0,7.071
+			C2.44,41.268,3.721,41.755,5,41.755c1.278,0,2.56-0.487,3.535-1.464l12.343-12.342l12.343,12.343
+			c0.976,0.977,2.256,1.464,3.535,1.464s2.56-0.487,3.535-1.464c1.953-1.953,1.953-5.119,0-7.071L27.948,20.878z" />
+							</g>
+						</svg>
+					</button>
+					<h2 id="login-title" class="popup__title popup__title--dec text-capitalize">Login</h2>
+					<form action="#" class="popup__form form" novalidate name="loginForm">
+						<div class="form__group">
+							<label class="form__label visually-hidden" for="login-email">Email Address</label>
+							<input class="form__input" type="email" id="login-email" name="email"
+								placeholder="Email Address" required autocomplete="email">
+						</div>
+						<div class="form__group">
+							<label class="form__label visually-hidden" for="login-password">Password</label>
+							<input class="form__input" type="password" id="login-password" name="password"
+								placeholder="Password" required autocomplete="current-password">
+						</div>
+						<div class="form__row">
+							<div class="form__checkbox checkbox">
+								<input type="checkbox" class="checkbox__input" id="login-remember-checkbox"
+									name="rememberMe">
+								<label class="checkbox__label" for="login-remember-checkbox">Remember me</label>
+							</div>
+							<a href="#" class="form__reset-password">Forgot password?</a>
+						</div>
+						<button type="submit" class="form__btn">Login</button>
+						<div class="form__footer">
+							<div>Don't you have an account?</div>
+							<button type="button" data-link="signup-popup" class="form__link popup-link">
+								Sign up
+							</button>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="popup" id="signup-popup" aria-hidden="true" role="dialog" aria-labelledby="signup-title">
+		<div class="popup__body">
+			<div class="popup__content">
+				<div class="popup__content-inner">
+					<button type="button" class="popup__close close-popup" aria-label="close popup">
+						<svg fill="#ffffff" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg"
+							xmlns:xlink="http://www.w3.org/1999/xlink" width="800px" height="800px"
+							viewBox="0 0 41.756 41.756" xml:space="preserve" aria-hidden="true" focusable="false">
+							<g>
+								<path d="M27.948,20.878L40.291,8.536c1.953-1.953,1.953-5.119,0-7.071c-1.951-1.952-5.119-1.952-7.07,0L20.878,13.809L8.535,1.465
+			c-1.951-1.952-5.119-1.952-7.07,0c-1.953,1.953-1.953,5.119,0,7.071l12.342,12.342L1.465,33.22c-1.953,1.953-1.953,5.119,0,7.071
+			C2.44,41.268,3.721,41.755,5,41.755c1.278,0,2.56-0.487,3.535-1.464l12.343-12.342l12.343,12.343
+			c0.976,0.977,2.256,1.464,3.535,1.464s2.56-0.487,3.535-1.464c1.953-1.953,1.953-5.119,0-7.071L27.948,20.878z" />
+							</g>
+						</svg>
+					</button>
+					<h2 id="signup-title" class="popup__title popup__title--dec text-capitalize">sign up</h2>
+					<form action="#" class="popup__form form" novalidate name="signupForm">
+						<div class="form__group">
+							<label class="form__label visually-hidden" for="signup-name">Full Name</label>
+							<input class="form__input" type="text" id="signup-name" name="name" placeholder="Full Name"
+								required autocomplete="name">
+						</div>
+						<div class="form__group">
+							<label class="form__label visually-hidden" for="signup-email">Email Address</label>
+							<input class="form__input" type="email" id="signup-email" name="email"
+								placeholder="Email Address" required autocomplete="email">
+						</div>
+						<div class="form__group">
+							<label class="form__label visually-hidden" for="signup-password">Password</label>
+							<input class="form__input" type="password" id="signup-password" name="password"
+								placeholder="Password" required autocomplete="new-password">
+						</div>
+						<div class="form__group">
+							<label class="form__label visually-hidden" for="signup-confirm-password">Confirm
+								Password</label>
+							<input class="form__input" type="password" id="signup-confirm-password"
+								name="confirmPassword" placeholder="Confirm Password" required
+								autocomplete="new-password">
+						</div>
+						<button type="submit" class="form__btn">create account</button>
+						<div class="form__footer">
+							<div>Already have an account?</div>
+							<button type="button" data-link="login-popup" class="form__link popup-link">Login</button>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="popup" id="order-popup" aria-hidden="true" role="dialog" aria-labelledby="order-popup-title">
+		<div class="popup__body">
+			<div class="popup__content">
+				<div class="popup__content-inner">
+					<button type="button" class="popup__close close-popup" aria-label="close popup">
+						<svg fill="#ffffff" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg"
+							xmlns:xlink="http://www.w3.org/1999/xlink" width="800px" height="800px"
+							viewBox="0 0 41.756 41.756" xml:space="preserve" aria-hidden="true" focusable="false">
+							<g>
+								<path d="M27.948,20.878L40.291,8.536c1.953-1.953,1.953-5.119,0-7.071c-1.951-1.952-5.119-1.952-7.07,0L20.878,13.809L8.535,1.465
+			c-1.951-1.952-5.119-1.952-7.07,0c-1.953,1.953-1.953,5.119,0,7.071l12.342,12.342L1.465,33.22c-1.953,1.953-1.953,5.119,0,7.071
+			C2.44,41.268,3.721,41.755,5,41.755c1.278,0,2.56-0.487,3.535-1.464l12.343-12.342l12.343,12.343
+			c0.976,0.977,2.256,1.464,3.535,1.464s2.56-0.487,3.535-1.464c1.953-1.953,1.953-5.119,0-7.071L27.948,20.878z" />
+							</g>
+						</svg>
+					</button>
+					<h2 id="order-popup-title" class="popup__title popup__title--dec text-capitalize">order your mirror
+					</h2>
+					<form action="#" class="popup__form form" novalidate name="orderForm">
+						<div class="form__group">
+							<label class="form__label visually-hidden" for="order-user-name">Full Name</label>
+							<input class="form__input" type="text" id="order-user-name" name="name"
+								placeholder="Full Name" required autocomplete="name">
+						</div>
+						<div class="form__group">
+							<label class="form__label visually-hidden" for="order-user-nickname">Nickname</label>
+							<input class="form__input" type="text" id="order-user-nickname" name="nickname"
+								placeholder="Nickname" required autocomplete="nickname">
+						</div>
+						<div class="form__group">
+							<label class="form__label visually-hidden" for="order-user-phone">Phone Number</label>
+							<input class="form__input" type="tel" id="order-user-phone" name="phone"
+								placeholder="Phone Number" required autocomplete="tel">
+						</div>
+						<div class="form__group">
+							<label class="form__label visually-hidden" for="order-user-city">City</label>
+							<input class="form__input" type="text" id="order-user-city" name="city" placeholder="City"
+								required autocomplete="address-level2">
+						</div>
+						<div class="form__group">
+							<label class="form__label visually-hidden" for="order-user-address">Full Address</label>
+							<textarea class="form__textarea" id="order-user-address" name="fullAddress"
+								placeholder="Full Address" required autocomplete="street-address"></textarea>
+						</div>
+						<fieldset class="form__radio-group radio-group">
+							<legend class="radio-group__legend text-capitalize">delivery method:</legend>
+							<div class="radio-group__items">
+								<div class="radio-group__item">
+									<input class="radio-group__input" type="radio" id="order-delivery-pickup"
+										name="delivery" value="pickup" checked>
+									<label class="radio-group__label" for="order-delivery-pickup">
+										Pickup
+									</label>
+								</div>
+								<div class="radio-group__item">
+									<input class="radio-group__input" type="radio" id="order-delivery-courier"
+										name="delivery" value="courier">
+									<label class="radio-group__label" for="order-delivery-courier">
+										Home Delivery
+									</label>
+								</div>
+							</div>
+						</fieldset>
+						<button type="submit" class="form__btn">complete order</button>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script src="js/app.min.js?_v=20251210000717"></script>
+</body>
+
+</html>
